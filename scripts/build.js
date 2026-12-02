@@ -401,7 +401,7 @@ function build(lang) {
       siteName: lang === 'en' ? (enDict.site.siteName || SITE_NAME) : SITE_NAME,
       nav: buildNav(lang),
       body: p.body,
-      footerNote: lang === 'en' ? enDict.ui.footerNote : '本站为纯静态站点。',
+      footerNote: lang === 'en' ? enDict.ui.footerNote : '',
       jsonld: p.jsonld,
       ads,
     });
