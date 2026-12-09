@@ -5,7 +5,7 @@
 # whiteLabel · 热记忆片段（自动生成，勿手改）
 
 > 由 `knowledge/scripts/build-hotmem.js` 从库内 `hot: true` 条目编译，事实源是知识库仓。
-> 生成时间：2026-12-09 01:51Z　条数：4
+> 生成时间：2026-12-09 09:50Z　条数：4
 - **架构口径：开源免费的白标静态站套件，main-api/scripts/wl-kit 的下游镜像**（2026-12-09）
   whiteLabel（零站 · 白标静态站套件）是**开源交付物、非自有站**，商业化口径已改为**开源免费，不再有买断/交付链路**。它是 `main-api/scripts/wl-kit` 的**下游镜像**——存在双源同名风险（站点仓三件套 vs main-api 镜像）。
   出处：`10-projects/whiteLabel/decisions.md:16`
