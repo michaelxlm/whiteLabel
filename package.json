@@ -9,7 +9,8 @@
     "build:en": "node scripts/build-en.js",
     "llms": "node scripts/gen-llms.js",
     "serve": "node server/index.js",
-    "dev": "node scripts/build.js && node server/index.js"
+    "dev": "node scripts/build.js && node server/index.js",
+    "check:mirror": "node scripts/check-mirror.js"
   },
   "engines": {
     "node": ">=16"
