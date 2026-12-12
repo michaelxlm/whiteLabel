@@ -10,6 +10,7 @@
     "llms": "node scripts/gen-llms.js",
     "serve": "node server/index.js",
     "dev": "node scripts/build.js && node server/index.js",
+    "check": "npm run check:mirror",
     "check:mirror": "node scripts/check-mirror.js"
   },
   "engines": {
