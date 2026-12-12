@@ -68,7 +68,7 @@ main { padding: 2.5rem 0 4rem; }
   padding: 1rem; background: var(--bg-elev); display: flex; gap: 1rem; align-items: center;
 }
 .ad-card img { width: 72px; height: 72px; object-fit: cover; border-radius: var(--radius-sm); }
-.ad-label { font-size: .72rem; color: var(--text-soft); text-transform: uppercase; letter-spacing: .06em; }
+.ad-label { font-size: .72rem; color: var(--text-soft); text-transform: none; letter-spacing: 0; }
 
 /* 页脚 */
 .site-footer { border-top: 1px solid var(--border); padding: 2rem 0; color: var(--text-soft); font-size: .9rem; }
