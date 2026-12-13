@@ -30,12 +30,16 @@
     {{BODY}}
   </main>
   <footer class="site-footer">
-    <div class="wrap">
-      <span>© <span id="y"></span> {{SITENAME}}</span>
-      <span>{{FOOTER_NOTE}}{{ICP}}</span>
-    </div>
-    <div class="wrap promo-foot">
-      <span>零站由 <a href="https://xuliming.com/white-label.html" target="_blank" rel="noopener">xuliming.com 零站</a> 提供 · 开源免费 · <a href="https://github.com/michaelxlm/whiteLabel" target="_blank" rel="noopener">GitHub 仓库</a></span>
+    <div class="wrap wl-foot">
+      <div class="wl-foot-brand">
+        <a href="/">{{SITENAME}}</a>
+        <span>{{FOOTER_NOTE}}</span>
+      </div>
+      <div class="wl-foot-bottom">
+        <span>© <span id="y"></span> {{SITENAME}}{{ICP}}</span>
+        <nav aria-label="页脚链接"><a href="/sitemap.xml">站点地图</a><a href="/about.html">关于</a><a href="#top" class="wl-foot-top">回到顶部 <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"></path></svg></a></nav>
+      </div>
+      <div class="wl-foot-promo">零站由 <a href="https://xuliming.com/white-label.html" target="_blank" rel="noopener">xuliming.com 零站</a> 提供 · 开源免费 · <a href="https://github.com/michaelxlm/whiteLabel" target="_blank" rel="noopener">GitHub 仓库</a></div>
     </div>
   </footer>
   <script>window.__ADS={{{ADS_JSON}}};window.__LANG="{{LANG}}";</script>
